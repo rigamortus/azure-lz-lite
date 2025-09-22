@@ -1,0 +1,65 @@
+{
+    "vnets": {
+        "value": [
+            {
+                "name": "hub-vnet",
+                "location": "North Europe",
+                "tags": {
+                    "Name": "hub-vnet-test",
+                    "Team": "DevOps"
+                },
+                "addressprefix": "192.168.0.0/16",
+                "rg": "hub-rg"
+            },
+            {
+                "name": "spoke-vnet-workload",
+                "location": "North Europe",
+                "tags": {
+                    "Name": "spoke-vnet-test",
+                    "Team": "DevOps"
+                },
+                "addressprefix": "192.169.0.0/16",
+                "rg": "spoke-rg-workload"
+            },
+            {
+                "name": "spoke-vnet-dmz",
+                "location": "North Europe",
+                "tags": {
+                    "Name": "spoke-vnet-dmz-test",
+                    "Team": "DevOps"
+                },
+                "addressprefix": "192.170.0.0/16",
+                "rg": "spoke-rg-dmz"
+            }
+        ]
+    },
+    "subnets": {
+        "value": [
+              {
+                "name": "AzureFirewallSubnet",
+                "addressprefix": "192.168.1.0/24",
+                "rg": "hub-rg"
+              },
+              {
+                "name": "AzureBastionSubnet",
+                "addressprefix": "192.168.2.0/24",
+                "rg": "hub-rg"
+              },
+              {
+                "name": "Management",
+                "addressprefix": "192.168.3.0/24",
+                "rg": "hub-rg"
+              },
+             {
+                "name": "workload-subnet",
+                "addressprefix": "192.169.0.0/24",
+                "rg": "spoke-rg-workload"
+              },
+              {
+                "name": "dmz-subnet",
+                "addressprefix": "192.170.0.0/24",
+                "rg": "spoke-rg-dmz"
+              }
+        ]
+    }
+}
